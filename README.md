@@ -1,8 +1,8 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=5B21B6&center=false&vCenter=true&width=600&lines=Backend+%7C+C%23+%7C+ASP.NET+Core)
 
-> **Desenvolvedor backend em C# e .NET.** Escrevo APIs com ASP.NET Core e EF Core sobre SQL Server, em Clean Architecture, com testes de integração no Docker via Testcontainers. Uso Docker para subir os ambientes e GitHub Actions para o CI.
+> **Construo soluções backend e full-stack em C# e .NET, com código organizado e fácil de manter.**
 >
-> **IA aplicada:** integro modelos de linguagem locais com Ollama, usando OllamaSharp e Microsoft.Extensions.AI. Já apliquei isso em um agendamento de consultas via WhatsApp e em um assistente para suporte interno de TI.
+> **Construo sistemas de IA: LLMs, agentes e integrações com MCP.**
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasdomingosdev/)
 
