@@ -1,8 +1,6 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=5B21B6&center=false&vCenter=true&width=600&lines=Backend+%7C+C%23+%7C+ASP.NET+Core)
 
-> **Construo soluções backend e full-stack em C# e .NET, com código organizado e fácil de manter.**
->
-> **Construo sistemas de IA: LLMs, agentes e integrações com MCP.**
+> **Desenvolvedor de software focado em soluções backend e full-stack com C# e .NET.** Gosto de construir sistemas fáceis de manter e de evoluir, com código organizado, bem testado e pensado desde o começo para crescer. Também trabalho com inteligência artificial, construindo LLMs, agentes e integrações com MCP que tornam os sistemas mais úteis no dia a dia. O que me move é transformar problemas reais em soluções simples e confiáveis, do desenho da arquitetura até a entrega em produção.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasdomingosdev/)
 
